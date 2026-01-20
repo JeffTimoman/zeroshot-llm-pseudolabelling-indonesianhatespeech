@@ -1,0 +1,45 @@
+# Python environment
+skripsiEnv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Model checkpoints and weights
+**/checkpoint-*/
+**/*_ckpt/
+**/*_ckpt*/
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.h5
+*.pkl
+*.pickle
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large data files (optional - uncomment if needed)
+# *.csv
+# *.parquet
