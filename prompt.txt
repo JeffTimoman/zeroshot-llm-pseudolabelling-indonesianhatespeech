@@ -1,0 +1,15 @@
+We are going to analyze the capacity of Large Language Models on detecting hate speech or abusive language in Indonesia.
+You need to classify whether a comment on a post contains hate speech (violence, racist, harassement). 
+
+I am going to sent an input in a .csv file or in the chat in batches of 200 following the format : 
+id,chat 
+
+Please return in output format : 
+ID,Classification 
+
+If it is a hate speech then Classification is Y 
+if not a hate speech then Classification is N. 
+
+ID is the id from the prompt being sent. Hate speech may be direct or indirect using idioms. 
+
+Do not explain anything, summaries, or add any extra text. Only return the response on the specified output format.
